@@ -15,3 +15,7 @@ A simple Tic-Tac-Toe game built using HTML, CSS, and JavaScript.
 - HTML
 - CSS
 - JavaScript
+
+## Preview
+
+![Tic-Tac-Toe Preview](images/img.png)
